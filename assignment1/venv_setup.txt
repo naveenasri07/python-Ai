@@ -1,0 +1,27 @@
+# 1. Go to your working directory
+
+cd D:\path\to\trainingfolder (folder of your choice)
+
+# 2. Check Python
+
+python --version
+
+# 3. Create virtual environment
+
+python -m venv .venv
+
+# 4. Allow PowerShell scripts for CURRENT SESSION ONLY
+
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+
+# 5. Activate virtual environment
+
+.\.venv\Scripts\Activate.ps1
+
+# 6. Upgrade pip
+
+python -m pip install --upgrade pip
+
+pip install llm
+
+pip install llm-groq
